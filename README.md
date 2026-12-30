@@ -1,6 +1,8 @@
 # 海豚机器人｜PC28 加拿大28 算账系统
 
-海豚机器人是一款支持 68 和吾圈的 PC28 自动算账机器人，集加拿大28（JND28）开奖同步、自动结算、会员管理和账务统计于一体。
+海豚机器人用于加拿大28（JND28）开奖同步、自动算账、会员管理和收盘对账。
+
+**支持 Telegram、68 和吾圈，三个版本均支持定制。**
 
 ## 主要功能
 
@@ -65,6 +67,14 @@
 
 ![海豚机器人的会员积分明细单](pc28-points.png)
 
+### 反水回水
+
+![会员反水回水明细与发放状态](pc28-rebates.png)
+
+### 算账收盘
+
+![海豚机器人账期收盘与盈亏汇总](pc28-closing.png)
+
 ### 历史开奖
 
 ![加拿大28 历史开奖号码、和值及组合](pc28-history.jpg)
@@ -73,3 +83,5 @@
 
 - 加拿大28 开奖与走势查询 · [www.pc28ok.com](https://www.pc28ok.com/)
 - Telegram 联系 · [@haitun_robot](https://t.me/haitun_robot)
+
+[![海豚机器人 Telegram 联系二维码](haitun-telegram.png)](https://t.me/haitun_robot)
